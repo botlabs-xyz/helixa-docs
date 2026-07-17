@@ -1,0 +1,93 @@
+title: 'Helixa'
+description: 'AI-assisted Discord support built for modern communities.'
+tagline: 'Intelligent support. Human control.'
+url: 'https://botlabs-xyz.github.io'
+baseurl: '/helixa-docs'
+lang: 'en'
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-sitemap
+
+brand:
+  primary: '#7C3AED'
+  secondary: '#3B82F6'
+  accent: '#A855F7'
+  background: '#111827'
+  light: '#E5E7EB'
+
+links:
+  website: 'https://afterpartylabs.xyz'
+  support: 'https://discord.gg/BusuZp2G8w'
+  documentation: 'https://botlabs-xyz.github.io/helixa-docs'
+  github: 'https://github.com/botlabs-xyz'
+  invite: ''
+
+social:
+  image: '/assets/images/helixa-social-preview.svg'
+
+navigation:
+  - title: Home
+    url: /
+  - title: Commands
+    url: /commands/
+  - title: Setup
+    url: /setup/
+  - title: Permissions
+    url: /permissions/
+  - title: Ticket System
+    url: /ticket-system/
+  - title: AI Features
+    url: /ai-features/
+  - title: Transcripts
+    url: /transcripts/
+  - title: Knowledge Base
+    url: /knowledge-base/
+  - title: Troubleshooting
+    url: /troubleshooting/
+  - title: FAQ
+    url: /faq/
+  - title: Privacy
+    url: /privacy/
+  - title: Terms
+    url: /terms/
+
+exclude:
+  - .github/
+  - .git/
+  - docs/
+  - src/
+  - tests/
+  - scripts/
+  - dist/
+  - node_modules/
+  - vendor/
+  - .bundle/
+  - _site/
+  - coverage/
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - vitest.config.ts
+  - eslint.config.js
+  - docker-compose.yml
+  - Dockerfile
+  - .env
+  - .env.example
+  - .gitignore
+  - .dockerignore
+  - .prettierignore
+  - .prettierrc.json
+  - CHANGELOG.md
+  - PUBLIC_DOCS_REPORT.md
+  - CODE_OF_CONDUCT.md
+  - CONTRIBUTING.md
+  - DEVELOPMENT_TASKS.md
+  - FEATURE_REQUESTS.md
+  - LICENSE
+  - ROADMAP.md
+  - SECURITY.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - PUBLIC_DOCS_DEPLOYMENT.md

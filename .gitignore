@@ -1,0 +1,10 @@
+# Jekyll build output and local dependency state
+_site/
+.jekyll-cache/
+.sass-cache/
+vendor/
+.bundle/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
